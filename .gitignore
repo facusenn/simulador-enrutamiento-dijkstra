@@ -1,0 +1,6 @@
+*.o
+simulador_rutas
+*.exe
+*.tar
+.gstack/
+.vscode/
